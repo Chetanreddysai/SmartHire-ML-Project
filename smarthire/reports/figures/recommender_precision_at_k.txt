@@ -1,0 +1,1 @@
+Precision@5 (category-match proxy): 1.000
